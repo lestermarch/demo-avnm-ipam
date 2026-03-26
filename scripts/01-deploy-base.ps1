@@ -1,5 +1,5 @@
 # ============================================================================
-# Section 2 — Deploy AVNM instance and IPAM pools (pre-demo setup)
+# Section 2 -- Deploy AVNM instance and IPAM pools (pre-demo setup)
 # ============================================================================
 # Deploys: Azure Virtual Network Manager, root pool (10.0.0.0/8),
 #          and three child pools (Dev /16, Test /16, Prod /16).

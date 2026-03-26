@@ -1,5 +1,5 @@
 # ============================================================================
-# Cleanup — Tear down all demo resources
+# Cleanup -- Tear down all demo resources
 # ============================================================================
 #
 # Usage:  .\scripts\99-cleanup.ps1

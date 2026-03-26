@@ -1,5 +1,5 @@
 # ============================================================================
-# Section 3a — Create a VNet in the Dev IPAM pool (auto-allocated CIDR)
+# Section 3a -- Create a VNet in the Dev IPAM pool (auto-allocated CIDR)
 # ============================================================================
 # The VNet address space is automatically assigned from the Dev pool.
 # No manual CIDR entry is needed.
@@ -27,6 +27,6 @@ Write-Host "`n[OK] vnet-dev-001 created with auto-allocated address space." -For
 Write-Host ""
 Write-Host "Portal checklist:" -ForegroundColor Yellow
 Write-Host "  1. Open vnet-dev-001 in the portal"
-Write-Host "  2. Check Address space — the CIDR was auto-assigned from the Dev pool"
+Write-Host "  2. Check Address space -- the CIDR was auto-assigned from the Dev pool"
 Write-Host "  3. Note: no manual CIDR entry was required"
 Write-Host ""

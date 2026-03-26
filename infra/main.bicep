@@ -47,7 +47,7 @@ resource rootPool 'Microsoft.Network/networkManagers/ipamPools@2024-05-01' = {
   location: location
   properties: {
     displayName: 'Organisation Root Pool'
-    description: 'Top-level address space for the organisation — covers the entire 10.x.x.x range.'
+    description: 'Top-level address space for the organisation -- covers the entire 10.x.x.x range.'
     addressPrefixes: [
       rootPoolPrefix
     ]

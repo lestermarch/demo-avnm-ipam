@@ -1,5 +1,5 @@
 # ============================================================================
-# Section 4 — Show IPAM pool utilisation
+# Section 4 -- Show IPAM pool utilisation
 # ============================================================================
 # Queries the AVNM REST API to display pool usage for each child pool.
 #

@@ -1,5 +1,5 @@
 # ============================================================================
-# Section 5 — Demonstrate overlap prevention
+# Section 5 -- Demonstrate overlap prevention
 # ============================================================================
 # Attempts to create a VNet with a manually specified CIDR that overlaps an
 # existing allocation.  The deployment SHOULD fail with a conflict error,
@@ -28,10 +28,10 @@ az deployment group create `
 
 Write-Host ""
 if ($LASTEXITCODE -ne 0) {
-    Write-Host "[EXPECTED] Deployment failed — AVNM blocked the overlapping CIDR." -ForegroundColor Green
+    Write-Host "[EXPECTED] Deployment failed -- AVNM blocked the overlapping CIDR." -ForegroundColor Green
     Write-Host ""
     Write-Host "Key message:" -ForegroundColor Yellow
-    Write-Host "  Without IPAM, this failure only shows up at deployment time — hours later."
+    Write-Host "  Without IPAM, this failure only shows up at deployment time -- hours later."
     Write-Host "  With IPAM, the conflict is caught BEFORE any resource is deployed."
 } else {
     Write-Host "[WARNING] Deployment succeeded unexpectedly. Check the template." -ForegroundColor Red
