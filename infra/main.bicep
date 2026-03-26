@@ -54,6 +54,9 @@ resource rootPool 'Microsoft.Network/networkManagers/ipamPools@2024-05-01' = {
   }
 }
 
+// Child pools are chained sequentially to avoid PreconditionFailed errors
+// when multiple pools attempt to register against the same parent concurrently.
+
 // ── Dev Child Pool (10.10.0.0/16) ──────────────────────────────────────────────
 resource devPool 'Microsoft.Network/networkManagers/ipamPools@2024-05-01' = {
   parent: networkManager
@@ -83,7 +86,7 @@ resource testPool 'Microsoft.Network/networkManagers/ipamPools@2024-05-01' = {
       testPoolPrefix
     ]
   }
-  dependsOn: [rootPool]
+  dependsOn: [devPool]
 }
 
 // ── Prod Child Pool (10.30.0.0/16) ─────────────────────────────────────────────
@@ -99,7 +102,7 @@ resource prodPool 'Microsoft.Network/networkManagers/ipamPools@2024-05-01' = {
       prodPoolPrefix
     ]
   }
-  dependsOn: [rootPool]
+  dependsOn: [testPool]
 }
 
 // ── Outputs ─────────────────────────────────────────────────────────────────────
