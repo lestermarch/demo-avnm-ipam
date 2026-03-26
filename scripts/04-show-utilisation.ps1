@@ -21,7 +21,7 @@ foreach ($pool in @(
     @{ Name = 'Test'; Id = $TestPoolId },
     @{ Name = 'Prod'; Id = $ProdPoolId }
 )) {
-    Write-Host "── $($pool.Name) Pool ──" -ForegroundColor Yellow
+    Write-Host "-- $($pool.Name) Pool --" -ForegroundColor Yellow
 
     $usage = az rest `
         --method POST `
